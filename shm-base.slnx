@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="km/shm-base.vcxproj" Id="d8a4f2b7-1e63-4c95-9b2f-3e7a5d8c1f26">
+    <Deploy />
+  </Project>
+  <Project Path="um/shm-base-um.vcxproj" Id="e9c3b5a1-7f24-4d86-a1e5-8b4f2c6d9a73" />
+</Solution>

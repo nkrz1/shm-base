@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.lib
+*.sys
+*.cat
+*.exe
+*.map
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+
+# MSBuild intermediate
+Win32/
+ARM64/
+*.dir/
+*.pch
+*.iobj
+*.ipdb
